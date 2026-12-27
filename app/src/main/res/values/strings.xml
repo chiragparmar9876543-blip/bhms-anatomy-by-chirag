@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">BHMS Anatomy</string>
+    <string name="copyright_label">© Chirag Parmar</string>
+    <string name="copyright_full">Copyright © Chirag Parmar · 1st Year BHMS Anatomy</string>
+    <string name="tab_atlas">Atlas</string>
+    <string name="tab_notes">Notes</string>
+    <string name="tab_diagrams">Diagrams</string>
+    <string name="tab_quiz">MCQs</string>
+    <string name="search_hint">Search notes, nerves, bones, MCQs…</string>
+    <string name="hero_subtitle">1st Year BHMS · Human Anatomy</string>
+    <string name="hero_title">Your Essential\nStudy Companion</string>
+    <string name="featured_diagrams">Interactive Plates</string>
+    <string name="regional_modules">Syllabus Regions</string>
+    <string name="about_title">About BHMS Anatomy</string>
+    <string name="about_body">Curated revision notes, interactive anatomical plates, schematic diagrams, and exam-focused MCQs aligned with the 1st Year BHMS Human Anatomy syllabus (Paper I &amp; Paper II).</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "BHMS Anatomy",
+  "description": "1st Year BHMS Human Anatomy study companion with structured notes, interactive atlas diagrams, high-yield MCQs, and offline progress tracking by Chirag Parmar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
